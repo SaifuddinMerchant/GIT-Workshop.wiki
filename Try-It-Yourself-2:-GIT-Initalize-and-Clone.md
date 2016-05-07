@@ -29,11 +29,11 @@ alternate: `git log --stat --pretty=short --graph`
 
 `git remote add origin <git repository link>`  
 `git remote -v`  
-`git push master origin` OR shortcut `git push`
+`git push master origin` OR alternate: `git push`
 
 ## Switch User
 
 ### Team Member gets this project from the remote repository so he/she can work on it
 
-`git clone <git repository link>` 
+`git clone <git repository link>`  
 `git remote -v`
