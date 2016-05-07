@@ -14,7 +14,5 @@
 
 `git help config`  
 
-`
-    git config --global user.email “saifuddin.merchant@gmail.com"  
-    git config --global user.name “Saif"
-`
+`git config --global user.email “saifuddin.merchant@gmail.com"`  
+`git config --global user.name “Saif"`
