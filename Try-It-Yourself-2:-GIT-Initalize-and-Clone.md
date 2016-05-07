@@ -12,6 +12,7 @@
 ### Check the initial status of your files
 
 `git status`  
+
 ![GIT Init view Status](https://dl.dropboxusercontent.com/u/439270/GIT/GIT%20status%20-%20Init.jpg)
 
 ### [Stage](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics) and Commit your files
