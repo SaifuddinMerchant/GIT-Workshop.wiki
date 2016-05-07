@@ -1,22 +1,33 @@
+## Create a branch
 
-Create a branch
-
+`git branch` -- view all branches 
 git branch feature1
-git branch
 
-Switch to your feature branch and perform a commit
-git checkout feature1
-git commit -am "Feature 1 commit"
+![GIT Branch - List of Branches](https://dl.dropboxusercontent.com/u/439270/GIT/Git%20Branch%20-%20List.jpg)
 
-Project Manager - Emergency, the ReadMe.md file must be updated
+### Create a new Feature 1
+* Switch to your feature branch and perform a commit  
 
-git checkout master
-git status
+`git checkout feature1`  
+`git commit -am "Feature 1 commit"`
 
-makes changes to the ReadMe.md file
+alternate: `git checkout -b feature1` --create a branch called feature1 and check it out (switch to it as head)
 
-git add .
-git commit --message "Making an emergency change as requested"
+### Project Manager - Emergency
+
+* The ReadMe.md file must be updated
+
+`git checkout master`  
+`git status`  
+
+* Makes changes to the ReadMe.md file
+
+git commit --am "Making an emergency change as requested"
+
+* Push the changes in Master to the remote branch
+`git push`
+
+### Back to work on Feature 1
 
 git checkout feature1
 
