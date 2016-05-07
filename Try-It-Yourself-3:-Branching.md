@@ -14,7 +14,7 @@
 
 alternate: `git checkout -b feature1` --create a branch called feature1 and check it out (switch to it as head)
 
-### Project Manager - Emergency
+### Project Manager - Emergency (**_Manager Fix 1_**)
 
 * The ReadMe.md file must be updated
 
@@ -26,30 +26,29 @@ alternate: `git checkout -b feature1` --create a branch called feature1 and chec
 `git commit --am "Making an emergency change as requested"`
 
 * Push the changes in Master to the remote branch
+
 `git push`
 
 ### Back to work on Feature 1
 
 `git checkout feature1`
 
-make additional feature changes and commit
+* Make additional feature changes and commit (DIY)
 
-Push your new feature branch to the remote repository
+* Push your new feature branch to the remote repository
+
 `git push origin feature1`
 
-Try It Yourself 3b - Branching
+### Mean while team 2 is working on new Feature 2
 
-Create a branch
+`git checkout -b feature2`  
 
-`git branch feature2`  
-`git branch`
+* Make the changes as needed
 
-Switch to your feature branch and perform a commit
-`git checkout feature2`  
-
-Make the changes as needed
 `git add .`  
 `git commit -m "Feature 2 commit"`
 
-Push your new feature branch to the remote repository
+* Push your new feature branch to the remote repository
 git push origin feature2
+
+### Remote Repository Status
