@@ -15,8 +15,7 @@
 `git commit --message "Initialize the My Application Test project"`
 
 alternate (for non new files): `git commit -am "Initialize the My Application Test project"`  
--a  
---all  
+New Options -a OR --all  
 Tell the command to automatically stage files that have been modified and deleted, but new files you have not told Git about are not affected.
 
 ### View commit history
