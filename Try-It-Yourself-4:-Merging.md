@@ -8,7 +8,8 @@ git pull is a shortcut available for _git fetch_ and _git merge_
 
 * check all the branches you have pulled down
 
-`git branch`
+`git branch`  
+`git remote -v`
 
 * Merge feature1 to the master branch
 
