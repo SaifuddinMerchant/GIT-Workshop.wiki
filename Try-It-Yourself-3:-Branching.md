@@ -11,9 +11,10 @@
 `git checkout feature1`  
 
 * Add new files for Common.java and Feature1.java
+
 `git diff`  
-`git add .` 
-`git diff --cahced`   
+`git add .`  
+`git diff --cahced`  
 `git commit -m "Feature 1 commit"`
 
 alternate: `git checkout -b feature1` --create a branch called feature1 and check it out (switch to it as head)
