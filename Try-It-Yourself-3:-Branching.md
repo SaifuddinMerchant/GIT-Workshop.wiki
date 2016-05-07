@@ -52,3 +52,4 @@ alternate: `git checkout -b feature1` --create a branch called feature1 and chec
 git push origin feature2
 
 ### Remote Repository Status
+![Remote Repository Status at end of step](https://dl.dropboxusercontent.com/u/439270/GIT/GIt%20Remote%20Repo%20-%20Status.jpg)
