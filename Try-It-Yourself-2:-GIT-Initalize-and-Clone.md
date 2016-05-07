@@ -7,30 +7,33 @@
 
 ### Initialize the local GIT repository
 
-    git init 
+`git init` 
 
 ### [Stage](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics) and Commit your files
 
-``git add .
-git commit --message "Initialize the My Application Test project"
+`git add .`
+`git commit --message "Initialize the My Application Test project"`
 
-alternate: git commit -am "Initalize the My Application Test project"
+alternate: `git commit -am "Initialize the My Application Test project"`
 
-View commit history
+### View commit history
 
-git log
-alternate: git log --stat --pretty=short --graph
+`git log`  
+alternate: `git log --stat --pretty=short --graph`
 
-Push changes to remote repository
+## Remote Repository
 
-a) Create a blank remote repository called "My Application Test" on github
+### Push changes to remote repository
 
-git remote add origin <git repository link>
+1. Create a blank remote repository called "My Application Test" on github
 
-git remote -v
-git push
+`git remote add origin <git repository link>`  
+`git remote -v`  
+`git push master origin` OR shortcut `git push`
 
-Team Member gets this project so he/she can work on it
+## Switch User
 
-git clone <git repository link>
-git remote -v
+### Team Member gets this project from the remote repository so he/she can work on it
+
+`git clone <git repository link>` 
+`git remote -v`
