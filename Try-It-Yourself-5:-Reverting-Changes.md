@@ -1,13 +1,13 @@
-## Revering changes
-### Soft revert
+## Resetting changes
+### Soft reset
 
 `git reset --soft *_commit-number_*`
 
-### Mixed revert
+### Mixed reset
 
 `git reset --mixed *_commit-number_*`
 
-### Hard revert
+### Hard reset
 
 `git reset --hard *_commit-number_*`
 
@@ -19,7 +19,7 @@ git clean -fd   -- -f is force, -d is remove directories
 
 * Reverting last committed changed 
 
-`git revert HEAD^`
+`git reset HEAD^`
 
 * Revert the changes specified by the fourth last commit in HEAD and create a new commit with the reverted changes.
 
