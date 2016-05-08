@@ -16,7 +16,7 @@
 
 ### Remove all untracked files and directories. 
 
-git clean -fd   -- -f is force, -d is remove directories
+`git clean -fd`   -- -f is force, -d is remove directories
 
 ### Revert Syntax
 
