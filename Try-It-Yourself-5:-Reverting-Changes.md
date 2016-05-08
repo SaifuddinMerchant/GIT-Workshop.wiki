@@ -1,4 +1,7 @@
 ## Resetting changes
+
+* RESET for removing history. Should be only used on branches that have not been shared
+
 ### Soft reset
 
 `git reset --soft *_commit-number_*`
@@ -16,6 +19,8 @@
 git clean -fd   -- -f is force, -d is remove directories
 
 ### Revert Syntax
+
+* REVERT a commit and creates a new commit with the reverted changes. Does not over-right the history. Required if you have remote shared your branch
 
 * Reverting last committed changed 
 
