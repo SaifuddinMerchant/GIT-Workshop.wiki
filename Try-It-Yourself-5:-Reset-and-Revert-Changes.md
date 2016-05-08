@@ -24,7 +24,7 @@
 
 * Reverting last committed changed 
 
-`git reset HEAD^`
+`git revert HEAD^`
 
 * Revert the changes specified by the fourth last commit in HEAD and create a new commit with the reverted changes.
 
