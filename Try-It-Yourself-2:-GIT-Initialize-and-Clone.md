@@ -17,7 +17,7 @@
 
 ### [Stage](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics) and Commit your files
 
-`git add .`
+`git add .`  
 `git commit --message "Initialize the My Application Test project"`
 
 alternate (for non new files): `git commit -am "Initialize the My Application Test project"`  
