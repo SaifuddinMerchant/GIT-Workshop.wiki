@@ -38,7 +38,7 @@ alternate: `git log --stat --pretty=short --graph`
 
 `git remote add origin <git repository link>`  
 `git remote -v`  
-`git push master origin` OR alternate: `git push`
+`git push origin master` OR alternate: `git push`
 
 ## Switch User
 
