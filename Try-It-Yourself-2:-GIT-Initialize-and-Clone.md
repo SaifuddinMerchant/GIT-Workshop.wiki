@@ -44,5 +44,6 @@ alternate: `git log --stat --pretty=short --graph`
 
 ### Team Member gets this project from the remote repository so he/she can work on it
 
+`git remote add origin <git repository link>`  
 `git clone <git repository link>`  
 `git remote -v`
