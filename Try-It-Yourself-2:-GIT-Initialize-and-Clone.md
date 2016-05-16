@@ -1,5 +1,5 @@
 ### Basic Folder Setup
-1. Create a project called **My Application Test**
+1. Create a project called **My-Application-Test**
 2. Create a folder structure locally - src/main/java
 3. Copy the ReadMe.md File provided to the project home folder
 
