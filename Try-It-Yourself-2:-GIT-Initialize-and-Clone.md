@@ -1,7 +1,8 @@
 ### Basic Folder Setup
 1. Create a project called **My-Application-Test**
-2. Create a folder structure locally - src/main/java
-3. Copy the ReadMe.md File provided to the project home folder
+2. Content: https://dl.dropboxusercontent.com/u/439270/Introduction%20To%20GIT/Introduction%20To%20GIT.zip
+3. Create a folder structure locally - src/main/java
+4. Copy the ReadMe.md File provided to the project home folder
 
 ## Local Repository
 
